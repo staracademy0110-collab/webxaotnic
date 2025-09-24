@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Developer Portfolio - Zamonaviy Saytlar</title>
+    <meta name="description" content="Men siz uchun zamonaviy va qulay sayt yarataman. Landing page, o'quv markazlari va kafe uchun maxsus saytlar.">
+    <meta property="og:title" content="Web Developer Portfolio">
+    <meta property="og:description" content="Professional web developer - Landing page, biznes saytlar va vizitka saytlar yaratish.">
+    <meta property="og:type" content="website">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Parallax Background -->
+    <div class="parallax-bg">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>Web Xaotnic</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Bog'lanish</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="hero-title">
+                Men siz uchun <span class="highlight">zamonaviy</span> va <span class="highlight">qulay</span> sayt yarataman
+            </h1>
+            <p class="hero-subtitle">
+                <span id="typing-text"></span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Xizmatlarimni ko'rish</a>
+                <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content" data-aos="fade-right">
+                <div class="about-text">
+                    <h2 class="section-title">Men haqimda</h2>
+                    <div class="about-description">
+                        <p>Salom! Men <strong>Muxtarov Shaxriyor</strong>. Veb-sayt ishlab chiqishni endi boshlaganman, lekin allaqachon o'z birinchi loyihamni yaratdim.</p>
+                        <p>Har bir mijoz uchun saytni <span class="highlight">shaxsiy yondashuv</span> bilan ishlab chiqaman.</p>
+                        <p>Mening maqsadim - sizning biznesingiz uchun <strong>mukammal raqamli yechim</strong> yaratish.</p>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Web Developer</h3>
+                            <p>Frontend & Backend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Xizmatlar</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Landing Page</h3>
+                    <p>Reklama yoki bitta mahsulot uchun bitta sahifali sayt.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Zamonaviy dizayn</li>
+                        <li><i class="fas fa-check"></i> Mobil moslashuv</li>
+                        <li><i class="fas fa-check"></i> Tez yuklanish</li>
+                        <li><i class="fas fa-check"></i> SEO optimizatsiya</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Biznes Sayt</h3>
+                    <p>Kafe, o'quv markazi, xizmat ko'rsatuvchilar uchun batafsil sahifa.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Ma'lumot sahifalari</li>
+                        <li><i class="fas fa-check"></i> Menyu/Xizmatlar</li>
+                        <li><i class="fas fa-check"></i> Manzil va kontakt</li>
+                        <li><i class="fas fa-check"></i> Galereya</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>Vizitka Sayt</h3>
+                    <p>Odam yoki tashkilotni qisqa tanishtirish uchun oddiy sayt.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Shaxsiy ma'lumotlar</li>
+                        <li><i class="fas fa-check"></i> Portfolio</li>
+                        <li><i class="fas fa-check"></i> Kontakt ma'lumotlari</li>
+                        <li><i class="fas fa-check"></i> Ijtimoiy tarmoqlar</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pricing-note" data-aos="fade-up" data-aos-delay="400">
+                <p><i class="fas fa-handshake"></i> Narx kelishiladi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Portfolio</h2>
+            <div class="portfolio-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Mening Birinchi Loyiham</h3>
+                        <p>Bu mening birinchi loyiham. Dizayn va funksiyalarini o'zim yaratdim. Keyingi loyihalarim bundan ham mukammal bo'ladi.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <a href="https://staracademy0110-collab.github.io/staracademy7/" target="_blank" class="portfolio-btn">
+                                Saytni Ko‘rish
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Mijozlar fikri</h2>
+            <div class="testimonials-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-placeholder">
+                    <i class="fas fa-quote-left"></i>
+                    <p>“Star Academy o‘quv markazimiz uchun veb-sayt tayyorlab bergan Shaxriyorni chin dildan minnatdorlik bilan ta’kidlab o‘tmoqchiman. U nafaqat professional, balki o‘z ishiga mas’uliyat bilan yondashadigan, mijozning har bir fikrini inobatga oladigan inson ekan. Saytimiz chiroyli, qulay va zamonaviy chiqdi. Shaxriyorning mehnati va samimiy yordami uchun katta rahmat! 🌟 Biz bunday hamkorlikdan juda mamnunmiz.”</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mavlon Rakhmonkulov</h4>
+                            <p>Star Academy o'quv markazi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Kontaktlar</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Bog'lanish uchun</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telegram</h4>
+                            <a href="https://t.me/Thehighesteverytime230978" target="_blank">@Thehighesteverytime230978</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:abduvohidshabov@gmail.com">abduvohidshabov@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <a href="tel:+998901234567">+998 91 530 90 08</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/yourusername">_the_highest_everytime</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email manzilingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Telefon raqamingiz">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Xabar matni" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>Web Xaotnic Portfolio</span>
+                </div>
+                <div class="social-links">
+                    <a href="@Thehighesteverytime230978"><i class="fab fa-telegram"></i></a>
+                    <a href="mailto:abduvohidshabov@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+998915309008"><i class="fas fa-phone"></i></a>
+                    <a href="_the_highest_everytime"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Web Xaotnic Portfolio. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
